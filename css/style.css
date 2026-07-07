@@ -1,0 +1,214 @@
+@charset "UTF-8";
+
+body,h1,h2,h3,h4,p,ul,ol,li,img,article {
+	margin: 0;
+	padding: 0;}
+
+ul,li {list-style: none;}
+
+a{text-decoration: none;}
+
+* {box-sizing: border-box;} /* paddingとborderを幅と高さに含める */
+
+body {
+	font-family: 'Avenir','Helvetica Neue','Helvetica','Arial','Hiragino Sans','ヒラギノ角ゴシック',YuGothic,'Yu Gothic','メイリオ',Meiryo,'ＭＳ Ｐゴシック','MS PGothic';
+	line-height: 1.8;
+}
+
+
+
+
+/* ヘッダー部分・ロゴ・サイトタイトル */
+.header-box {
+	background-color: rgb(193, 210, 221);
+	display: flex;
+	align-items: center;
+	/* height: 210; */
+}
+
+.header_logo img {width: 400px;}
+
+
+/* メインナビゲーションと検索box */
+.navBox{margin-left: auto;
+	align-items: center;
+}
+
+.navBox li {
+	width: 200px;
+}
+
+.global-nav {
+	/* margin-bottom: 10px; */
+	border-bottom: 1px solid #fff;}
+
+.global-nav ul {display: flex;}
+
+.global-nav li a {
+	margin-right: 20px;
+	font-size: 20px;
+	color: #333;
+	letter-spacing: 2px;
+	transition: 0.5s ease;}
+
+.global-nav li a:hover {color: #fe72aa;}
+
+.global-nav li i{font-size: 20px;
+	margin-right: 20px;}
+	
+.navBox_down .space{
+	margin-left: 40px;
+	width: auto;
+}
+
+
+.navBox_down{
+	margin-left: 0px;
+	
+	display: flex;
+}
+
+.navBox_down ul {
+	display: flex;
+}
+.navBox_down li a {
+	margin-right: 20px;
+	font-size: 20px;
+	color: #333;
+	letter-spacing: 2px;
+	transition: 0.5s ease;}
+
+.navBox_down li a:hover {color: #fe72aa;}
+
+.navBox_down li i{font-size: 20px;
+	margin-right: 20px;}
+	
+.navBox_down .space{margin-left: 40px;}
+
+
+/* 未成年注意 */
+.children {
+	background-color: #FF7104;
+	font: 24px bold;
+	text-align: center;
+	color: #fff;
+}
+
+/* 背景 */
+main {
+	width: 100%;
+	height: 760px;
+	background-image: url(../images/size_down.jpg);
+}
+
+/* RECOMMEND~set */
+article {
+	background: -moz-linear-gradient(to bottom,#7DC5D5,#C19E9B 50%,#D6D3E0); 
+	background: -webkit-linear-gradient(to bottom,#7DC5D5,#C19E9B 50%,#D6D3E0); 
+	background: linear-gradient(to bottom,#7DC5D5,#C19E9B 50%,#D6D3E0);
+	padding: 20px 0;
+}
+
+.RECOMMEND h2{
+	size: 40px;
+	color: #003E49;
+}
+
+.RECOMMEND h3{
+	size: 32px;
+	color: #003E49;
+}
+
+.RECOMMEND {
+	background-color: #D6D3E0;
+	width: 20%;
+	text-align: center;
+	margin: 0 auto 20px;
+}
+
+
+.set {
+	background-color: #C19E9B;
+	width: 80%;
+	text-align: center;
+	margin: 0 auto;
+	display: flex;
+}
+
+.sell{
+	width: 20%;
+	background-color: #D9D9D9;
+	margin: 50px auto;
+}
+
+.sell img{
+	width: 50%;
+	margin-top: 50px;
+}
+
+/* RECOMMEND~set ここまで */
+
+
+/* mail */
+.mail {
+	display: flex;
+}
+
+.mail div {
+	width: 40%;
+	margin: 30px auto;
+}
+
+.mail img {
+	width: 100%;
+}
+
+/* mail ここまで */
+
+/* information */
+.information {
+	background-color: #D9D9D9;
+	width: 70%;
+	margin: 0 auto;
+	text-align: center;
+	padding: 40px 0;
+}
+
+.dayinfomation {
+	width: 70%;
+	margin: 30px auto 0;
+}
+
+.dayinfo {
+	display: flex;
+}
+
+.day + .info {
+	padding: 0 90px;
+}
+
+/* information ここまで */
+
+/* ranking */
+.ranking {
+	text-align: center;
+	margin: 30px auto;
+}
+
+.ranking h2 {
+	color: #003E49;
+}
+
+.product {
+	display: flex;
+}
+
+.goods {
+	width: 15%;
+	margin: 0 auto;
+	background-color: #D9D9D9;
+}
+
+.goods img {
+	width: 100%;
+}
